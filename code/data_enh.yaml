@@ -1,0 +1,6 @@
+train: ../train_enh/images
+val: ../valid_enh/images
+test: ../test_enh/images
+
+nc: 12
+names: ['MERGE', 'NO ENTRY', 'NO LEFT TURN', 'NO RIGHT TURN', 'NO U TURN', 'SCHOOL ZONE', 'SLIPPERY ROAD', 'SPEED LIMIT 100KMH', 'SPEED LIMIT 40KMH', 'STOP', 'UNEVEN ROAD', 'WALK CROSS']
